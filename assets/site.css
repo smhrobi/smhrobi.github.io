@@ -151,8 +151,9 @@
   .results { display:grid; gap:1.5rem; margin-top:1.3rem; }
   .figure { max-width:700px; margin:0; border:1px solid var(--rule); border-radius:4px; background:#ffffff; padding:1rem; box-shadow:var(--shadow); }
   .figure img { width:100%; height:auto; display:block; border-radius:2px; }
-  .figure figcaption { font-family:var(--mono); font-size:.73rem; line-height:1.55; color:var(--ink-soft); margin-top:.8rem; }
-  .figure figcaption b { color:var(--ink); font-weight:600; }
+  /* the figure panel stays white in both themes, so its caption keeps the light-theme inks */
+  .figure figcaption { font-family:var(--mono); font-size:.73rem; line-height:1.55; color:#55606e; margin-top:.8rem; }
+  .figure figcaption b { color:#15202b; font-weight:600; }
   .plot { max-width:340px; border:1px dashed var(--rule); border-radius:4px; background:var(--panel); padding:1.1rem; min-height:150px; display:flex; flex-direction:column; }
   .plot .frame { flex:1; border-radius:3px; background:repeating-linear-gradient(135deg, transparent 0 13px, color-mix(in srgb, var(--accent) 5%, transparent) 13px 26px); border:1px solid var(--rule-soft); display:grid; place-items:center; margin-bottom:.8rem; min-height:90px; }
   .plot .frame span { font-family:var(--mono); font-size:.62rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); text-align:center; padding:.5rem; }
@@ -266,6 +267,7 @@
   .chips { display:flex; flex-wrap:wrap; gap:.45rem; margin-top:.2rem; }
   .chips span { font-family:var(--mono); font-size:.71rem; color:var(--ink-soft); border:1px solid var(--rule); border-radius:4px; padding:.22rem .55rem; background:var(--panel); }
   .cv-foot { font-size:.85rem; color:var(--ink-faint); margin-top:1rem; max-width:none; }
+  .cv-note { font-size:.92rem; color:var(--ink-soft); margin:.5rem 0 0; max-width:none; }
 
   /* ---- subpage header ---- */
   .pagehead { padding:clamp(2.2rem,6vw,4rem) 0 0; }
